@@ -25,8 +25,8 @@
     "web"
   ],
   "overrides": {
-    "body-parser": "2.3.0",
-    "fast-uri": "3.1.4",
+    "body-parser": "2.4.0",
+    "fast-uri": "3.1.9",
     "find-my-way": "9.7.0"
   },
   "scripts": {

@@ -228,7 +228,8 @@ export type StoredSession = {
 export const MODEL_OPTIONS = [
   { id: DEFAULT_CLAUDE_MODEL, label: 'Opus 5.5', hint: 'agentic coding and knowledge work' },
   { id: 'claude-opus-4-8', label: 'Opus 4.8', hint: 'previous Opus model' },
-  { id: 'claude-fable-5-1', label: 'Fable 5.1', hint: 'long-horizon agentic work' },
+  { id: 'claude-fable-5-2', label: 'Fable 5.2', hint: 'reasoning and long-horizon agentic work' },
+  { id: 'claude-fable-5-1', label: 'Fable 5.1', hint: 'previous Fable model' },
   { id: 'claude-fable-5', label: 'Fable 5', hint: 'previous Fable model' },
   { id: 'claude-sonnet-5', label: 'Sonnet 5', hint: 'fast frontier model' },
   { id: 'claude-sonnet-4-6', label: 'Sonnet 4.6', hint: 'balanced' },
