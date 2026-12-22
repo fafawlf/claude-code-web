@@ -227,6 +227,7 @@ export type StoredSession = {
 // Models exposed in the UI. Labels are stable display names; ids map to SDK model strings.
 export const MODEL_OPTIONS = [
   { id: DEFAULT_CLAUDE_MODEL, label: 'Opus 5.5', hint: 'agentic coding and knowledge work' },
+  { id: 'claude-opus-5-6', label: 'Opus 5.6', hint: 'coding, analysis and design' },
   { id: 'claude-opus-4-8', label: 'Opus 4.8', hint: 'previous Opus model' },
   { id: 'claude-fable-5-2', label: 'Fable 5.2', hint: 'reasoning and long-horizon agentic work' },
   { id: 'claude-fable-5-1', label: 'Fable 5.1', hint: 'previous Fable model' },
